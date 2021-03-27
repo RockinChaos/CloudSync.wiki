@@ -1,4 +1,4 @@
-##ItemJoin-Bungee
+## ItemJoin-Bungee
 
 A spigot-bungee handshake.
 
