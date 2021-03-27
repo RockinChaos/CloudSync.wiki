@@ -1,6 +1,7 @@
 ItemJoin-Bungee
 
 A spigot-bungee handshake.
+
 ---
 About
 This plugin currently exists to allow the ItemJoin plugin to passthrough BungeeCord commands.
