@@ -3,6 +3,7 @@
 
 
 [Home](https://github.com/RockinChaos/ItemJoin-Bungee/wiki)
+* [Resolution-Center](https://github.com/RockinChaos/ItemJoin-Bungee/wiki/Resolution-Center)
 * [Recent Changes](https://github.com/RockinChaos/ItemJoin-Bungee/wiki/Recent-Changes)
 * [DevLog](https://github.com/RockinChaos/ItemJoin-Bungee/wiki/DevLog)
 
