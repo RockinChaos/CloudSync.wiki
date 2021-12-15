@@ -5,5 +5,5 @@ CloudSync-v1.0.0-RELEASE
 ## Changelog
 
 **Added:**
-* `bungee:` passthrough for item commands from locale servers.
+* `bungee:` pass-through for item commands from locale servers.
   * This is specific to the ItemJoin plugin, not CloudSync.
