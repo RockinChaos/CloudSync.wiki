@@ -1,7 +1,7 @@
 <p align="center">
 These are the changes in the latest versions of the snapshots and are pending official release.
-If you are interested in testing the latest snapshot and giving some feedback, test it here; <a href="http://ci.craftationgaming.com/job/ItemJoin-Bungee/">Jenkins Server</a>
-Looking to provide feedback, let me know on <a href="https://github.com/RockinChaos/ItemJoin-Bungee/issues">GitHub</a> or <a href="https://discord.gg/D5FnJ7C">Join Our Discord Server</a>.
+If you are interested in testing the latest snapshot and giving some feedback, test it here; <a href="http://ci.craftationgaming.com/job/CloudSync/">Jenkins Server</a>
+Looking to provide feedback, let me know on <a href="https://github.com/RockinChaos/CloudSync/issues">GitHub</a> or <a href="https://discord.gg/D5FnJ7C">Join Our Discord Server</a>.
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@ Looking to provide feedback, let me know on <a href="https://github.com/RockinCh
 </p>
 
 <p align="center">
-ItemJoin-Bungee-v1.0.1-SNAPSHOT
+CloudSync-v1.0.1-SNAPSHOT
 </p>
 
 ## Changelog
