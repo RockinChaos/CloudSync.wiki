@@ -8,7 +8,7 @@ A spigot-bungee handshake.
 ### About
 This plugin currently exists to allows other plugins to pass-through proxy commands.
 
-If you are trying to use ItemJoin for example, `bungee: friends` on your custom item commands, you will need this plugin installed onto your BungeeCord server.
+If you are trying to use ItemJoin for example, `bungee: friends` on your custom item commands, you will need this plugin installed onto your proxy server.
 
 ### Installation
 1.) Drag and drop this plugin (CloudSync) into your proxy's plugins folder.
