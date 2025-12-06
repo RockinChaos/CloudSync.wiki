@@ -1,6 +1,8 @@
 ## CloudSync
 
 A spigot-bungee handshake.
+> [!NOTE]
+> Supports: BungeeCord, Velocity, Waterfall, HexaCord
 
 ---
 ### About
