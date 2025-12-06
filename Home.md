@@ -2,7 +2,7 @@
 
 A spigot-bungee handshake.
 > [!NOTE]
-> Supports: BungeeCord, Velocity, Waterfall, HexaCord
+> Supports: BungeeCord, Velocity, Waterfall, and HexaCord
 
 ---
 ### About
