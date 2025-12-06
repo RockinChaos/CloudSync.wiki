@@ -6,7 +6,7 @@ A spigot-bungee handshake.
 
 ---
 ### About
-This plugin currently exists to allows other plugins to pass-through BungeeCord commands.
+This plugin currently exists to allows other plugins to pass-through proxy commands.
 
 If you are trying to use ItemJoin for example, `bungee: friends` on your custom item commands, you will need this plugin installed onto your BungeeCord server.
 
